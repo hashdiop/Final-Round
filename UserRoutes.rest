@@ -1,0 +1,13 @@
+GET http://localhost:5000/api/users/
+
+###
+
+PATCH http://localhost:5000/api/users/6963bcc7b90c3e7c66a53d11
+Content-Type: application/json
+
+{
+    "email" : "hashdiop97@gmail.com",
+    "phone" : "+221781925648",
+    "name" : "Cheikh Hassana Diop"
+}
+###

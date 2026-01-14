@@ -1,0 +1,25 @@
+GET http://localhost:5000/api/payments
+
+###
+GET http://localhost:5000/api/payments/69646256b90c3e7c66a53d14
+
+###
+POST http://localhost:5000/api/payments
+Content-Type: application/json
+
+  {
+  "tenantId": "696453620f5494dc64d5abf8",
+  "propertyId": "6963caf969001684554579b9",
+  "amount": 150000
+  }
+
+###
+PATCH http://localhost:5000/api/payments/69646256b90c3e7c66a53d14
+Content-Type: application/json
+
+{
+    "amount": 125000
+} 
+
+###
+DELETE http://localhost:5000/api/payments/6964621db90c3e7c66a53d13

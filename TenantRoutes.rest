@@ -1,0 +1,27 @@
+GET http://localhost:5000/api/tenants
+
+###
+GET http://localhost:5000/api/tenants/696453620f5494dc64d5abf8
+
+###
+POST http://localhost:5000/api/tenants
+Content-Type: application/json
+
+  {
+    "propertyId": "6963caf969001684554579b9",
+    "name": "Cheikh Hassana Ndiaye",
+    "email": "awa.ndiaye@example.com",
+    "phone": "+221781234567",
+    "startDate": "2026-02-01T00:00:00.000Z"
+  }
+
+###
+PATCH http://localhost:5000/api/tenants/696453620f5494dc64d5abf8
+Content-Type: application/json
+
+{
+    "email": "awa.diofallp@gmail.fr"
+}
+
+###
+DELETE http://localhost:5000/api/tenants/696452fa0f5494dc64d5abf3
